@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-author 'Unstable Development'
+author 'Niko'
 description 'Un-Cityhall - Direct Job Assignment System with Multi-Job Support'
 version '1.0.0'
 

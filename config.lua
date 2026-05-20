@@ -40,6 +40,12 @@ Config.AvailableJobs = {
         giveItem = 'medbag',
         removeOnQuit = false
     },
+    ['bail'] = {
+        label = 'Bail Enforcement',
+        description = 'Track down bail jumpers and bring them to justice',
+        icon = 'fas fa-handcuffs',
+        defaultGrade = 0,
+    },
     ['fire'] = { 
         label = 'Firefighter', 
         description = 'Respond to fires and emergencies',
